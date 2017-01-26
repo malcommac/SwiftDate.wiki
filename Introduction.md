@@ -18,4 +18,5 @@ This important concept is the root of several problems for programmers when deal
 
 
 ***
-### Next › DateInRegion: How to manage Date in a world region 
+#### Prev ‹ [Index](https://github.com/malcommac/SwiftDate/wiki)
+#### Next › DateInRegion: How to manage Date in a world region 
