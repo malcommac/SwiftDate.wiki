@@ -1,10 +1,8 @@
-# Welcome to the SwiftDate wiki!
+<p align="center" >
+  <img src="https://raw.githubusercontent.com/malcommac/SwiftDate/master/logo.png" width=210px height=211 alt="SwiftDate" title="SwiftDate">
+</p>
 
-Under construction! 
+## Table Of Contents
 
-Priorities:
-
-1. We are working hard to resolve most of the issues from v2.0.
-1. Create documentation
-
-Keep calm and check out the development branch!
+- [Introduction](https://github.com/malcommac/SwiftDate/wiki/1.-Introduction)
+- [DateInRegion & Region](https://github.com/malcommac/SwiftDate/wiki/2.-DateInRegion-&-Region)
