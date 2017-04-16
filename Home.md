@@ -4,7 +4,4 @@
 
 ## Table Of Contents
 
-- [Introduction](https://github.com/malcommac/SwiftDate/wiki/1.-Introduction)
-- [DateInRegion & Region](https://github.com/malcommac/SwiftDate/wiki/2.-DateInRegion-&-Region)
-- [Default Region](https://github.com/malcommac/SwiftDate/wiki/3.-Default-Region)
-- [Get Date Components](https://github.com/malcommac/SwiftDate/wiki/4.-Get-Date-Components)
+- [Introduction: Absolute Date and DateInRegion](https://github.com/malcommac/SwiftDate/wiki/1.-Introduction:-Absolute-Date-and-DateInRegion)
