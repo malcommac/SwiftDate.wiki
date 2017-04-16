@@ -6,3 +6,4 @@
 
 - [Introduction: Absolute Date and DateInRegion](https://github.com/malcommac/SwiftDate/wiki/1.-Introduction:-Absolute-Date-and-DateInRegion)
 - [Date Components](https://github.com/malcommac/SwiftDate/wiki/2.-Date-Components)
+- [Create Dates](https://github.com/malcommac/SwiftDate/wiki/3.-Create-Dates)
